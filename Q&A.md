@@ -1,4 +1,4 @@
-## General questions
+### General questions
 
 0. Is the permission letter from DPWH sufficient in form and substance to make the dataset compatible with OSM?
 0. Is it possible to extrapolate an appropriate value for `bridge:structure` ~~and `bridge:support`~~ based on the fields: NUM_ABUTT, NUM_PIER, NUM_SPAN ?
