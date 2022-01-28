@@ -5,7 +5,7 @@
 
 ## Dataset fields
 
-| Fields | Add/Conflate with OSM | tag |
+| Fields | Add/Conflate/Extrapolate to OSM | tag |
 |---|:---:|---|
 | coordinates | ✗ |  |
 | ISLAND |  |  |
