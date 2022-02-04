@@ -33,7 +33,7 @@
 | HT_UNDER |  |  |  |  |
 | L_SDWALK | ? |  | infer for sidewalk:both ? |  |
 | R_SDWALK | ? |  | infer for sidewalk:both ? |  |
-| NUM_LANES | ? |  | maybe used for `lanes` key. Be careful, OSM may already have better data |  |
+| NUM_LANES | ? |  | maybe used for `lanes` key. | Be careful, OSM may already have better data |
 | BNR |  |  |  |  |
 | CROSSING |  |  |  | use info to describe the task, assist for hard-to-see mapper |
 | BRGY | 🗸 | append to: is_in |  |  |
