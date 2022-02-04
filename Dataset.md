@@ -48,5 +48,5 @@
 | SEC_LENGTH | ✕ |  |  |  |
 | ROUTE_NO | 🗸 | ref |  |  |
 | MaxBRHT | ? |  |  | max_height:physical ? |
-| MaxPierHT |  |  |  |  |
-| COMMENTS |  |  |  |  |
+| MaxPierHT | ✕ |  |  |  |
+| COMMENTS | ✕ |  |  |  |
