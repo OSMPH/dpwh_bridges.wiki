@@ -17,7 +17,7 @@
 * Also, if bridge name is added, we’ll want to make sure it’s going in the unique bridge name tag.  Its not a super common tag so I'm not sure if you are aware of it or not.  (https://wiki.openstreetmap.org/wiki/Key:bridge#Naming)
   > That wiki page/section doesn't mention any requirement for bridge names having to be "unique", or did I misunderstand the q? [name=erwin]
 
-## OSM data consumer support for man_made=bridge
+## data consumer support for man_made=bridge
 
 The following table shows a list of OSM data consumers that has been tested for man_made=bridge support:
 
