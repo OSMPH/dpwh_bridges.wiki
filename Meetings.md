@@ -6,9 +6,9 @@
 #### Agenda
 * Discuss pending issues, concerns or questions about the dataset
 * Prepare/Draft a proposal to be presented to the next LoCo meeting, and during asynch consultation/feedback period
-#### Participants
+##### Participants
 * Vince, Erwin, Timmy, Rally
-#### Discussions
+##### Discussions
 - Vince: This mapping project seems to require a lot of work. 
     > We should have a demo/workflow of how to map and tag the objects to be affected by this. [name=erwin]
 - Timmy: Apart from osm.org, what other data consumers support man_made=bridge? 
