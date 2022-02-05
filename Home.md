@@ -1,9 +1,9 @@
 # DPWH National Bridges Dataset 
-Mapping DPWH bridges on national highways, and conflating attributes and other inferred data from the [DPWH Road & Bridges Inventory (RBI)](https://www.dpwh.gov.ph/DPWH/gis/rbi).
+Detailed mapping of DPWH bridges on national highways, and conflating attributes and other inferred data from the [DPWH Road & Bridges Inventory (RBI)](https://www.dpwh.gov.ph/DPWH/gis/rbi).
 
 ![](https://i.imgur.com/K4Wi3Qh.png)
 
-## Affects local bridge-mapping convention
+## Effect on local bridge-mapping convention
 
 * **Current bridge tagging convention**: add the `bridge:name` to the highway object, exceptions for “historical landmarks”, where the highway name takes the bridge name.
 
