@@ -4,7 +4,7 @@
 
 0. Is the permission letter from DPWH sufficient in form and substance to make the dataset compatible with OSM?
 0. Is it possible to extrapolate an appropriate value for `bridge:structure` ~~and `bridge:support`~~ based on the fields: NUM_ABUTT, NUM_PIER, NUM_SPAN ?
-0. Is it acceptable to combine `is_in` values from BRGY + MUN ?
+0. Is it acceptable to combine `is_in` values from BRGY + MUN for this challenge?
 0. Is there a more suitable option than MapRoulette for hosting this challenge?
 0. To complete sub-national bridges, do we have region- or province-level LGU contacts to request a similar dataset for their geographic area?
 0. Is there any risk of data quality degradation of current OSM data? If so, how can they be mitigated?
@@ -21,7 +21,7 @@
 
 The following table shows a list of OSM data consumers that has been tested for man_made=bridge support:
 
-| OSM Data Consumer | rendering | search | other attributes |
+| OSM Data Consumer | rendering | search | extra attributes |
 |---|---|---|---|
 | Magic Earth | ✔ | ✔ | ✕ |
 | Maps.Me |  |  |  |
