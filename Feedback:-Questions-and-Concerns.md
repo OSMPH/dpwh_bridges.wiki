@@ -9,7 +9,7 @@
 0. Is there any risk of data quality degradation of current OSM data? If so, how can they be mitigated?
 0. Are you aware of any other DPWH dataset that might be interesting to add to OSM?
 
-### Other questions/feedback
+### Feedback received from non-public channels
 * For a road name like "Mindoro Oriental/Occidental East Coastal Rd” is this two road names?  I.e. Mindoro Oriental Rd & Occidental East Coastal Rd?
   > It looks like a road named after two provinces, probably close to their boundaries. Will look into this closely. [name=erwin]
 * Looks like there may be some proposed expressways in the dataset.  We’ll want to be careful how that information is added or if its added quite yet.
