@@ -7,6 +7,7 @@
 0. Is there a more suitable option than MapRoulette for hosting this challenge?
 0. To complete sub-national bridges, do we have region- or province-level LGU contacts to request a similar dataset for their geographic area?
 0. Is there any risk of data quality degradation of current OSM data? If so, how can they be mitigated?
+0. Are you aware of any other DPWH dataset that might be interesting to add to OSM?
 
 ### Other questions/feedback
 * For a road name like "Mindoro Oriental/Occidental East Coastal Rd” is this two road names?  I.e. Mindoro Oriental Rd & Occidental East Coastal Rd?
