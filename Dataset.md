@@ -29,7 +29,7 @@
 | BR_WIDTH | ✔ | for `width` key |  |  |
 | BR_LIFE |  |  |  |  |
 | LOAD_LIMIT | ✔ | for `max_weight` key |  | Maximum physical load limit. |
-| HT_OVER | ? |  |  | max_height:physical ? |
+| HT_OVER | ✔ |  |  | Mr. James Surot (DPWH Central Office): this is the physical height limit for vehicles using a truss-type bridge, measured from the deck to the height limit of the truss. This is not necessarily the legal height limit (i.e. `max_height`) and therefore should be used only for `max_height:physical` key.  |
 | HT_UNDER | ? |  |  |  |
 | L_SDWALK | ? |  | infer for `sidewalk:both` ? |  |
 | R_SDWALK | ? |  | infer for `sidewalk:both` ? |  |
