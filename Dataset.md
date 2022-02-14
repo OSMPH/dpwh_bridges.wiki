@@ -1,5 +1,5 @@
 ## Known issues
-* `max_weight` values are not consistently available. Check street-level imagery (e.g. Mapillary, KartaView, or other OSM-compatible sources) for readable values
+* `maxweight` values are not consistently available. Check street-level imagery (e.g. Mapillary, KartaView, or other OSM-compatible sources) for readable values
 * Ortographic/Typographic errors on names. Names (of bridge, highway) don't exactly meet expected ortography (i.e. painted on bridges), e.g. Sucat Bridge vs Sukat Bridge.
 * inconsistency of extrapolated bridge `lanes` values when used to set `lanes` for connected highway. For example, a bridge is built for 4 lanes, but highway only uses 2.
 
@@ -28,7 +28,7 @@
 | NUM_SPAN |  |  |  |  |
 | BR_WIDTH | ✔ | for `width` key |  |  |
 | BR_LIFE |  |  |  |  |
-| LOAD_LIMIT | ✔ | for `max_weight` key |  | Maximum physical load limit. |
+| LOAD_LIMIT | ✔ | for `maxweight` key |  | Maximum physical load limit. |
 | HT_OVER | ✔ |  |  | Mr. James Surot (DPWH Central Office): this is the physical height limit for vehicles using a truss-type bridge, measured from the deck to the height limit of the truss. This is not necessarily the legal height limit (i.e. `max_height`) and therefore should be used only for `max_height:physical` key.  |
 | HT_UNDER | ? |  |  |  |
 | L_SDWALK | ? |  | infer for `sidewalk:both` ? |  |
