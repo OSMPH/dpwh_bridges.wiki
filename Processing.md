@@ -52,5 +52,11 @@ The values found in the `is_in` are separated by semi-colons without spaces, and
 * Abbreviations, acronyms are spelled-out in full.
 * Missing "ñ" are corrected (e.g. Doña not Dona, Santo Niño not Santo Nino)
 * Fix identifiable issues (typographic, orthographic)
+* removal of technical terms in object names
+  * JCT - Junction
+  * NRJ - National Road Junction"
+  * (truss), (cantilever)
+  * RCDG - Reinforced Concrete Deck Girder
+  * RCBC - Reinforced Concrete Box Culvert 
 
 # Workflow
